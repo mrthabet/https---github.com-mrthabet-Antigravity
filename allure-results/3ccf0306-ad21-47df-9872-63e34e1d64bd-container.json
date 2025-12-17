@@ -1,0 +1,1 @@
+{"uuid":"3ccf0306-ad21-47df-9872-63e34e1d64bd","name":"com.tarh.base.BaseTest.setUp","children":["cddf3972-3b34-4cc2-8f17-dbfc94add37d"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1765990956558,"stop":1765990965492}],"afters":[],"start":1765990956556,"stop":1765990965492}
